@@ -114,7 +114,7 @@
     "glob": "^15.0.2",
     "mocha": "^12.0.3",
     "nyc": "^18.0.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "semantic-release": "^26.0.2",
     "semantic-release-vsce": "^6.1.8",
     "sinon": "^22.1.0",
